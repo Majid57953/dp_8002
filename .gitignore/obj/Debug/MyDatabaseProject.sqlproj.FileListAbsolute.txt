@@ -1,6 +1,0 @@
-D:\dp-800\MyDatabaseProject\bin\Debug\MyDatabaseProject.dacpac
-D:\dp-800\MyDatabaseProject\obj\Debug\Model.xml
-D:\dp-800\MyDatabaseProject\obj\Debug\refactor.xml
-D:\dp-800\MyDatabaseProject\obj\Debug\postdeploy.sql
-D:\dp-800\MyDatabaseProject\obj\Debug\predeploy.sql
-D:\dp-800\MyDatabaseProject\obj\Debug\preplan.sql
