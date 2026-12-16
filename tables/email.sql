@@ -1,8 +1,8 @@
 CREATE TABLE [dbo].[Email]
 (
 	[EmailId]       INT IDENTITY(1,1) NOT NULL,
-	[SenderEmail]   NVARCHAR(320)    NOT NULL,
-	[RecipientEmail] NVARCHAR(320)   NOT NULL,
+	[SenderEmail]   NVARCHAR(300)    NOT NULL,
+	[RecipientEmail] NVARCHAR(300)   NOT NULL,
 	[Subject]       NVARCHAR(998)    NULL,
 	[Body]          NVARCHAR(MAX)    NULL,
 	[ReceivedAt]    DATETIME2(0)     NOT NULL
