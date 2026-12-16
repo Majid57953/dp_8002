@@ -1,0 +1,6 @@
+D:\dp-800\MyDatabaseProject\bin\Release\MyDatabaseProject.dacpac
+D:\dp-800\MyDatabaseProject\obj\Release\Model.xml
+D:\dp-800\MyDatabaseProject\obj\Release\refactor.xml
+D:\dp-800\MyDatabaseProject\obj\Release\postdeploy.sql
+D:\dp-800\MyDatabaseProject\obj\Release\predeploy.sql
+D:\dp-800\MyDatabaseProject\obj\Release\preplan.sql
